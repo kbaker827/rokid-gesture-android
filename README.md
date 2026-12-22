@@ -1,5 +1,7 @@
 # Rokid Gesture HUD (Android)
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Navigate menus on your **Rokid AI glasses** using hand gestures detected by the glasses' own camera — no iPhone, no external device.
 
 Built for the Rokid AI glasses' **transparent OLED HUD display**: black pixels are off (transparent), so every coloured element renders as a floating AR overlay in your field of view. The camera feed is never shown on the HUD; the real world remains visible through the lenses.
